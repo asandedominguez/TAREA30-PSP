@@ -10,7 +10,7 @@ import java.util.Scanner;
 
 public class Cliente {
     public static void main(String[] args) {
-        try (Socket st = new Socket("localhost", 6666)) {
+        try (Socket st = new Socket("localhost", 6667)) {
             BufferedReader entrada = new BufferedReader(new InputStreamReader(st.getInputStream()));
             PrintWriter salida = new PrintWriter(st.getOutputStream(), true);
             Scanner scanner = new Scanner(System.in);

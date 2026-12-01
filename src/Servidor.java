@@ -11,7 +11,7 @@ import java.nio.charset.StandardCharsets;
 public class Servidor {
 
     public static void main(String[] args) {
-        try (ServerSocket dt = new ServerSocket(6666)) {
+        try (ServerSocket dt = new ServerSocket(6667)) {
             GestorRecord gestorRecord = new GestorRecord();
 
             while (true) {
